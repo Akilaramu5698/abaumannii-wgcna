@@ -12,7 +12,7 @@ Access the interactive web app at: [https://bic.sastra.edu/abcoexp/] or [https:/
 - `acinetobacter_wgcna_data.rds` - Processed WGCNA data
 
 ## Citation
-Rayala R, Ramu A, Ramakrishnan V. (2025). Integrative Transcriptomic and Co-expression Network Analysis Reveals Virulence-Resistance Crosstalk in _Acinetobacter baumannii_ under Doripenem Stress. [Journal Name], [Volume], [Pages].
+Ramu A, Rayala R, Ramakrishnan V. (2025). Integrative Transcriptomic and Co-expression Network Analysis Reveals Virulence-Resistance Crosstalk in _Acinetobacter baumannii_ under Doripenem Stress. [Journal Name], [Volume], [Pages].
 
 ## Contact
 Vigneshwar Ramakrishnan - vignesh@scbt.sastra.edu, 
